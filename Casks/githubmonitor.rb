@@ -1,6 +1,6 @@
 cask "githubmonitor" do
-  version "2.15.0"
-  sha256 "bf561478c312f2285bb72c9db1c18673351c1419a34653f290721c1ee5638473"
+  version "2.16.0"
+  sha256 "1002e152b167da26db592fbc3e7919785eac3a57992be1a997658dd923c7db20"
 
   url "https://github.com/sidler/GitHubMonitor/releases/download/v#{version}/GitHubMonitor-#{version}.zip"
   name "GitHub Monitor"
